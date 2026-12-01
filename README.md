@@ -146,3 +146,9 @@ Nearest neighbor - main.cpp, nearestNeighborTour(): Beginning at the starting ve
 
 
 USE THIS -----> https://chatgpt.com/share/6b0dda6c-730c-83ea-9730-f76e58ebeb82
+
+
+
+AI Disclaimer:
+
+AI was used throughout the entire course of this project. Most importantly, ChatGPT was responsible for the writing of the program code. AI was further utilized to assist with running costs, testing and troubleshooting, as well as understanding of the material. One thing ChatGPT got wrong, however, had to do with an error I was receiving upon compilation. During initial testing, the program encountered a linker error reporting an undefined reference to WinMain, preventing the executable from being generated. ChatGPT struggled to diagnose the issue because it was certain there was some kind of typo in the CMakeLists.txt, or the program was missing the main function entirely, even though neither were the case. Replacing the CMake configuration regenerated the build instructions and resolved the issue, suggesting that an outdated object file or inconsistent build state prevented the linker from correctly locating the program's entry point. 
